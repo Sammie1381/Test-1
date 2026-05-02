@@ -1,9 +1,5 @@
 public class main {
     public static void Main(String[] args){
 
-        Scanner
+                system.out.println("hello world");
 
-
-
-    }
-}
